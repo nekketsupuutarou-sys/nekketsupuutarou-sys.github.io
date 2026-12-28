@@ -1,26 +1,34 @@
 <!DOCTYPE html>
 <html lang="ja"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>はじめかた｜ピクセルペット</title>
+<title>はじめかた｜ここにタイトルを入力</title>
 <style>
-body{margin:0;background:#efe3c2;color:#3a2a22;font:16px/1.85 "Yu Gothic UI","Hiragino Sans","Noto Sans JP",sans-serif}
+@font-face{font-family:Dot;src:url(dot.woff2) format("woff2");font-display:swap}
+body{margin:0;background:#efe3c2;color:#3a2a22;font:16px/1.75 Dot,"Yu Gothic UI",sans-serif;font-synthesis:none;-webkit-font-smoothing:none}
 main{max-width:760px;margin:0 auto;padding:40px 28px 72px;background:#fffaec}
 h1{color:#8f3d2d;font-size:30px;margin:0 0 4px}h2{color:#8f3d2d;font-size:22px;margin:52px 0 12px;padding-bottom:6px;border-bottom:4px solid #e8d6ac}
 h3{font-size:17px;margin:28px 0 6px}p{margin:8px 0}ol,ul{padding-left:1.6em;margin:8px 0}li{margin:6px 0}
 img{display:block;max-width:100%;height:auto;margin:16px 0;image-rendering:pixelated}
-b.k{font-weight:600;background:#f6ecd0;border:1px solid #d8c391;padding:1px 7px;white-space:nowrap}
+b.k{font-weight:400;background:#f6ecd0;border:1px solid #d8c391;padding:1px 7px;white-space:nowrap}
 .n{background:#f6ecd0;padding:12px 18px;margin:16px 0}table{border-collapse:collapse;width:100%;margin:12px 0}
-th,td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid #e8d6ac}th{white-space:nowrap;font-weight:600}
+th,td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid #e8d6ac}th{white-space:nowrap;font-weight:400}
 nav a{margin-right:1.2em;white-space:nowrap}a{color:#8f3d2d}
-.r{display:inline-block;width:1.5em;height:1.5em;line-height:1.5em;border-radius:50%;background:#d62828;color:#fff;text-align:center;font-size:13px;font-weight:700}ol+img,p+img{margin-top:12px}
+.r{display:inline-block;width:1.5em;height:1.5em;line-height:1.5em;border-radius:50%;background:#d62828;color:#fff;text-align:center;font-size:13px;font-weight:400}ol+img,p+img{margin-top:12px}
 @media(max-width:560px){th{white-space:normal}}
+body{overflow-x:hidden}h2{position:relative}
+.koko{position:absolute;right:8px;bottom:0;margin:0}.koko.ue{bottom:auto;top:100%;margin-top:4px}.koko.uku{bottom:12px}
+.hajime{display:flex;align-items:flex-end;gap:16px;border-bottom:4px solid #8f3d2d;margin-bottom:14px}.hajime h1{flex:1;margin:0 0 6px}.hajime img{margin:0}.hajime a img{width:356px}
+.futari{display:grid;grid-template-columns:1fr 1fr;gap:12px 20px;margin:16px 0}.futari figure{margin:0}.futari img{margin:0 0 6px;width:100%}.futari figcaption{font-size:15px;line-height:1.6}
+#komatta+table{margin-top:80px}
+@media(max-width:560px){#komatta+table{margin-top:12px}.futari{grid-template-columns:1fr}.hajime{flex-wrap:wrap}.koko{display:none}}
+h1,h2{font-size:32px;line-height:1.3;font-weight:400}h3,th{font-size:16px;font-weight:400}h3,th,b:not(.k){color:#8f3d2d;font-weight:400}code{font-family:inherit}body{font-variant-ligatures:none}.ko p,.ko h3,.r,.futari figcaption{font-size:16px}@media(max-width:560px){h2{font-size:24px}}
 </style>
 </head><body><main>
-<h1>はじめかた</h1>
-<p>ピクセルペットをもらった人のためのページです。絵の <b style="color:#d62828">赤い枠</b> が、押す所です。</p>
+<div class="hajime"><h1>はじめかた</h1><img src="a_post.gif" width="104" height="44" alt="手紙をくわえて走るネズミ"><a href="index.html"><picture><source media="(prefers-reduced-motion:reduce)" srcset="p_logo.png"><img src="a_logo.gif" width="356" height="60" alt="ここにタイトルを入力（トップページへ）"></picture></a></div>
+<p>このソフトをもらった人のためのページです。絵の <b style="color:#d62828">赤い枠</b> が、押す所です。</p>
 <nav><a href="#in">1. 生き物を出す</a><a href="#google">2. Googleとつなぐ</a><a href="#ai">3. AIに頼む</a><a href="#tegami">4. 手紙を出す</a><a href="#komatta">困ったとき</a></nav>
 <div class="n"><p>生き物と遊ぶだけなら、<b>1だけ</b>で終わりです。2から先は、AIと手紙をやりとりしたい人だけ。</p></div>
 
-<h2 id="in">1. 生き物を出す</h2>
+<h2 id="in">1. 生き物を出す<img src="a_mouse.gif" width="76" height="56" alt="" class="koko"></h2>
 <ol>
 <li>もらった <b class="k">pixelpet.zip</b> を右クリックして、<b class="k">すべて展開</b> を選びます。</li>
 <li>展開したフォルダの <b class="k">setup.bat</b> をダブルクリックします。</li>
@@ -30,17 +38,19 @@ nav a{margin-right:1.2em;white-space:nowrap}a{color:#8f3d2d}
 </ol>
 <img alt="生き物を選ぶ画面。ネズミの札と「この子を出す」に印" width="520" height="352" src="g_menu.png">
 <p>画面の右下に家ができて、生き物が出てきます。</p>
-<img alt="画面の右下に、家があり、ネズミが走っている" width="760" height="280" src="g_desk.png">
+<picture><source media="(prefers-reduced-motion:reduce)" srcset="g_desk.png"><img src="a_deru.gif" width="760" height="280" alt="けむりが上がって家が建ち、中からネズミが出てくる"></picture>
 <div class="n"><p><b>「WindowsによってPCが保護されました」と出たら</b><br>個人で作ったもので、発行元の署名を付けていないためです。渡した人から直接もらったZIPなら、<b class="k">詳細情報</b> → <b class="k">実行</b> で進めます。</p>
 <p>会社のPCで止められたときは、無理に進めず、渡した人かPCの管理者に知らせてください。</p></div>
 <table>
 <tr><th>メニューを開く</th><td>生き物か家を、右クリックします。</td></tr>
-<tr><th>生き物を運ぶ</th><td>左ボタンでつかみます。</td></tr>
-<tr><th>家を動かす</th><td>家を左ボタンで長押しして、運びます。</td></tr>
 <tr><th>じゃまなとき</th><td>メニューの <b class="k">おうちに帰す</b> を押します。</td></tr>
 </table>
+<div class="futari">
+<figure><img src="a_tsumamu.gif" width="370" height="200" alt="カーソルでネズミをつまんで運び、放す"><figcaption><b>生き物を運ぶ</b><br>左ボタンでつかんで、放します。</figcaption></figure>
+<figure><img src="a_ie.gif" width="370" height="200" alt="カーソルで家を持ち上げて運び、放すと、けむりが上がって家が建つ"><figcaption><b>家を動かす</b><br>左ボタンで長押しして、運びます。郵便受けも、ついてきます。</figcaption></figure>
+</div>
 
-<h2 id="google">2. Googleとつなぐ</h2>
+<h2 id="google">2. Googleとつなぐ<img src="a_clione.gif" width="62" height="62" alt="" class="koko uku"></h2>
 <p>ここからは、手紙を使いたい人だけです。先に、要るものを確かめてください。</p>
 <ul>
 <li>Googleアカウント</li>
@@ -58,11 +68,11 @@ nav a{margin-right:1.2em;white-space:nowrap}a{color:#8f3d2d}
 <img alt="設定の画面の「Googleとつなぐ」に印" width="520" height="352" src="g_link.png">
 <ol start="3">
 <li>ブラウザが開くので、アカウントを選んで、許可します。アプリの名前の代わりに、このページの住所（github.io で終わる文字）が出ることがあります。「このアプリはGoogleで確認されていません」と出たら、<b class="k">詳細</b> から進めます。</li>
-<li>「許可を受け取りました」と出たら、ブラウザを閉じて、ピクセルペットに戻ります。</li>
+<li>「許可を受け取りました」と出たら、ブラウザを閉じて、ソフトの画面に戻ります。</li>
 </ol>
-<p>あなたのGoogle Driveに「ピクセルペットの郵便受け」というシートができて、家のとなりに郵便受けが立ちます。ピクセルペットから見えるのは、自分で作ったファイルだけです。</p>
+<p>あなたのGoogle Driveに「ピクセルペットの郵便受け」というシートができて、家のとなりに郵便受けが立ちます。このソフトから見えるのは、このソフトが作ったファイルだけです。</p>
 
-<h2 id="ai">3. AIに返事を頼む</h2>
+<h2 id="ai">3. AIに返事を頼む<img src="a_gecko.gif" width="58" height="100" alt="" class="koko"></h2>
 <p>つながると、設定の画面がこう変わります。上から順に進めます。</p>
 <img alt="つながったあとの設定の画面。AIの3つのボタン、「1 名前と相手を決める」「2 頼み文を写す」に印" width="520" height="352" src="g_ai.png">
 <h3>AIを選ぶ</h3>
@@ -71,9 +81,9 @@ nav a{margin-right:1.2em;white-space:nowrap}a{color:#8f3d2d}
 <p><b class="k">1 名前と相手を決める</b> を押します。<span class="r">1</span> があなたの名前、<span class="r">2</span> が手紙の相手です。そのままでも使えます。</p>
 <img alt="名前と相手の画面。自分の名前のボタンと、相手のボタンに印" width="520" height="352" src="g_who.png">
 <p>相手を押すと、名前と、性格や話し方を好きに書けます。書いたら <b class="k">決める</b> を押します。</p>
-<img alt="手紙の相手の画面。名前は「モカ」、性格は「のんびりした司書」と書いた例" width="520" height="352" src="g_one.png">
+<img alt="手紙の相手の画面。名前はClaudeのまま、性格を「のんびりした司書」と書いた例" width="520" height="352" src="g_one.png">
 <h3>AIに、Google Driveをつなぐ</h3>
-<p>ピクセルペットとつないだのと <b>同じGoogleアカウント</b> を、AIのほうにもつなぎます。</p>
+<p>さっきつないだのと <b>同じGoogleアカウント</b> を、AIのほうにもつなぎます。</p>
 <table>
 <tr><th>Claude</th><td><a href="https://claude.ai/plugins">claude.ai/plugins</a> で「Google Sheets」と「Google Drive」を探し、<b class="k">Connect</b>（または <b class="k">Add</b>）を押します。</td></tr>
 <tr><th>ChatGPT</th><td>Google Driveのアプリをつなぎます。</td></tr>
@@ -89,7 +99,7 @@ nav a{margin-right:1.2em;white-space:nowrap}a{color:#8f3d2d}
 <li>AIが作業の内容を見せるので、確かめて始めます。はじめは、8時30分から20時30分まで2時間おきです。Geminiの無料やAI Plusでは、1日1回になります。</li>
 </ol>
 
-<h2 id="tegami">4. 手紙を出す</h2>
+<h2 id="tegami">4. 手紙を出す<img src="a_post.gif" width="104" height="44" alt="" class="koko"></h2>
 <ol>
 <li>家のとなりの郵便受けを押して、<b class="k">新しい手紙</b> を押します。</li>
 </ol>
@@ -101,17 +111,17 @@ nav a{margin-right:1.2em;white-space:nowrap}a{color:#8f3d2d}
 <ol start="3">
 <li>返事は、AIが次に見に来たあとに届きます。届くと、生き物が取りに行って、<b>郵便受けの旗が上がります</b>。郵便受けを押すと読めます。</li>
 </ol>
-<img alt="郵便受けの旗が上がり、手紙が入っている。郵便受けに印" width="760" height="280" src="g_flag.png">
+<picture><source media="(prefers-reduced-motion:reduce)" srcset="g_flag.png"><img src="a_tegami.gif" width="760" height="280" alt="ネズミが気づいて走り出し、手紙をくわえて家にもどると、郵便受けの旗が上がる"></picture>
 <p>早く読みたいとき、Claudeなら <a href="https://claude.ai/scheduled-task">claude.ai/scheduled-task</a> で「ピクセルペットの手紙の返事」を開いて、いますぐ動かせます。</p>
 
-<h2 id="komatta">困ったとき</h2>
+<h2 id="komatta">困ったとき<img src="a_bat.gif" width="78" height="66" alt="" class="koko ue"></h2>
 <table>
 <tr><th>setup.bat が進まない</th><td>ZIPの中から直接開いていませんか。先に「すべて展開」してください。</td></tr>
 <tr><th>生き物がいない</th><td>画面いっぱいに何かを映していると、隠れます。それでもいなければ、デスクトップのおうちをダブルクリックしてください。</td></tr>
 <tr><th>「鍵がありません」と出る</th><td>もらったZIPに、入れ忘れがあります。渡した人に知らせてください。</td></tr>
-<tr><th>返事が来ない</th><td>ピクセルペットとAIで、同じGoogleアカウントを使っているか確かめてください。Claudeなら、<a href="https://claude.ai/scheduled-task">claude.ai/scheduled-task</a> で、許可を待って止まっていないかも見てください。</td></tr>
+<tr><th>返事が来ない</th><td>このソフトとAIで、同じGoogleアカウントを使っているか確かめてください。Claudeなら、<a href="https://claude.ai/scheduled-task">claude.ai/scheduled-task</a> で、許可を待って止まっていないかも見てください。</td></tr>
 <tr><th>片付けたい</th><td>手紙を使っていたら、先に設定で <b class="k">つなぐのをやめる</b> を2回押します。AIに頼んだ作業も止めてください。そのあと、Windowsの設定の「アプリ」からアンインストールします。</td></tr>
 </table>
 <p>もっとくわしいことは、メニューの <b class="k">説明書</b> にあります。分からない所や、おかしな動きがあったら、渡した人に教えてください。</p>
-<nav><a href="index.html">ピクセルペットのページへ</a><a href="privacy.html">プライバシーポリシー</a></nav>
+<nav><a href="index.html">トップページへ</a><a href="privacy.html">プライバシーポリシー</a></nav>
 </main></body></html>

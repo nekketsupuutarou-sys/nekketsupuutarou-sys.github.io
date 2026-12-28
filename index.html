@@ -1,35 +1,63 @@
 <!DOCTYPE html>
 <html lang="ja"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ピクセルペット</title>
+<title>ここにタイトルを入力</title>
 <style>
-body{margin:0;background:#efe3c2;color:#3a2a22;font:16px/1.85 "Yu Gothic UI","Hiragino Sans","Noto Sans JP",sans-serif}
-main{max-width:760px;margin:0 auto;padding:40px 28px 72px;background:#fffaec}
-h1{color:#8f3d2d;font-size:30px;margin:0 0 4px}h2{color:#8f3d2d;font-size:22px;margin:52px 0 12px;padding-bottom:6px;border-bottom:4px solid #e8d6ac}
-h3{font-size:17px;margin:28px 0 6px}p{margin:8px 0}ol,ul{padding-left:1.6em;margin:8px 0}li{margin:6px 0}
-img{display:block;max-width:100%;height:auto;margin:16px 0;image-rendering:pixelated}
-b.k{font-weight:600;background:#f6ecd0;border:1px solid #d8c391;padding:1px 7px;white-space:nowrap}
-.n{background:#f6ecd0;padding:12px 18px;margin:16px 0}table{border-collapse:collapse;width:100%;margin:12px 0}
-th,td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid #e8d6ac}th{white-space:nowrap;font-weight:600}
-nav a{margin-right:1.2em;white-space:nowrap}a{color:#8f3d2d}
+@font-face{font-family:Dot;src:url(dot.woff2) format("woff2");font-display:swap}
+body{margin:0;background:#efe3c2;color:#3a2a22;font:16px/1.75 Dot,"Yu Gothic UI",sans-serif;font-synthesis:none;-webkit-font-smoothing:none;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto;image-rendering:pixelated}a{color:#8f3d2d}
+.k{font-weight:400;background:#f6ecd0;border:1px solid #d8c391;padding:1px 7px;white-space:nowrap}
+.hashiru{position:relative;height:88px;overflow:hidden}.hashiru img{position:absolute;bottom:0;left:0;max-width:none}
+@keyframes migi{0%{transform:translateX(-220px)}60%,100%{transform:translateX(max(100vw,820px))}}@keyframes hidari{0%,8%{transform:translateX(max(100vw,820px))}75%,100%{transform:translateX(-220px)}}
+.migi{animation:migi 9s linear infinite}.hidari{animation:hidari 11s linear infinite}
+@media(prefers-reduced-motion:reduce){.migi,.hidari{animation:none;left:40%!important}}
+main{max-width:768px;margin:0 auto;padding:0 16px 40px}
+.e{position:relative;box-sizing:border-box;width:767px;max-width:100%;margin:0 auto;border:4px solid #8f3d2d;background:#7fb0a0}.e>picture>img,.e>img:first-child{width:100%}
+h1{margin:-26px auto 0;position:relative;width:712px;max-width:96%}h1 img{width:100%}
+nav{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px 18px;margin:14px 0 8px;font-weight:400}nav img{width:14px}nav a{text-decoration:none}nav a:hover{text-decoration:underline}
+.c{text-align:center;margin:8px 0}
+h2{color:#8f3d2d;font-size:22px;text-align:center;margin:56px 0 16px}
+.ko{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.ko div{background:#fffaec;border:4px solid #e8d6ac;padding:14px 6px 12px;text-align:center}
+.ko span{display:flex;height:200px;align-items:center;justify-content:center}.ko .ue{align-items:flex-start}.ko .sita{align-items:flex-end}.ko h3{margin:10px 0 2px;font-size:17px;color:#8f3d2d}.ko p{margin:0;font-size:14px;line-height:1.65;text-align:left}
+.ko p.wa{border-bottom:4px solid #e8d6ac;padding-bottom:6px;margin-bottom:8px;min-height:3.3em}
+.te{display:grid;grid-template-columns:1fr 416px;gap:20px;align-items:center}.te p{background:#fffaec;border:4px solid #8f3d2d;padding:12px 16px;margin:0 0 18px;position:relative}.te p:after{content:"";position:absolute;left:60px;bottom:-16px;border:8px solid transparent;border-top-color:#8f3d2d;border-bottom:0}
+.iku{display:block;width:fit-content;margin:28px auto 0;background:#8f3d2d;color:#fffaec;font-weight:400;font-size:16px;padding:12px 28px;text-decoration:none;box-shadow:0 4px 0 #5e261e}.iku:hover{background:#a34a38}.iku:active{transform:translateY(4px);box-shadow:none}
+.hako{background:#fffaec;border:4px solid #e8d6ac;padding:8px 24px 20px;margin-top:56px}.hako h2{text-align:left;font-size:16px;margin:20px 0 4px}.hako p{margin:4px 0}
+.yuka{background:#7fb0a0;border-top:4px solid #8f3d2d}.yuka .hashiru{height:100px}
+@media(max-width:680px){.ko{grid-template-columns:1fr 1fr}.te{grid-template-columns:1fr}h1{margin-top:-14px}.hako{padding:4px 16px 16px}}
+h1,h2{font-size:32px;line-height:1.3;font-weight:400}h3,th{font-size:16px;font-weight:400}h3,th,b:not(.k){color:#8f3d2d;font-weight:400}code{font-family:inherit}body{font-variant-ligatures:none}.ko p,.ko h3,.r,.futari figcaption{font-size:16px}@media(max-width:560px){h2{font-size:24px}}
 </style>
-</head><body><main>
-<h1>ピクセルペット</h1>
-<p>Windowsのデスクトップに、ドット絵の生き物が住むソフトです。ネズミ、クリオネ、ゲッコー、コウモリがいます。</p>
-<nav><a href="setup.html">はじめかた（絵つき）</a><a href="privacy.html">プライバシーポリシー</a></nav>
-<img alt="デスクトップの右下に、生き物の家と郵便受けが並んでいる" src="home.png">
-<h2>できること</h2>
-<ul>
-<li>生き物が、画面のはしや窓、アイコンのまわりで暮らします。</li>
-<li>家のとなりの郵便受けで、手紙を書いたり、読んだりできます。使わなくても、生き物とは遊べます。</li>
-</ul>
+</head><body>
+<div class="hashiru" aria-hidden="true"><img class="migi" src="a_post.gif" width="208" height="88" alt=""></div>
+<main>
+<div class="e"><picture><source media="(prefers-reduced-motion:reduce)" srcset="home.png"><img src="a_top.gif" width="759" height="441" alt="1つの画面に、ネズミ、クリオネ、ゲッコー、コウモリがいる。ネズミが手紙を取ってきて、郵便受けの旗が上がる"></picture></div>
+<h1><picture><source media="(prefers-reduced-motion:reduce)" srcset="p_logo.png"><img src="a_logo.gif" width="712" height="120" alt="ここにタイトルを入力"></picture></h1>
+<nav><a href="#dare">だれがいる？</a><img src="p_ashi.png" alt=""><a href="#tegami">手紙</a><img src="p_ashi.png" alt=""><a href="setup.html">はじめかた</a><img src="p_ashi.png" alt=""><a href="privacy.html">プライバシーポリシー</a></nav>
+<p class="c">「ここにタイトルを入力」は、Windowsのデスクトップに、ドット絵の生き物が住むソフトです。</p>
+
+<h2 id="dare">だれと暮らす？</h2>
+<div class="ko">
+<div><span class="sita"><img src="a_mouse.gif" width="152" height="112" alt="顔を洗い、立ちあがるネズミ"></span><h3>ネズミ</h3><p class="wa">クマネズミ</p><p>動物界<br>脊索動物門<br>哺乳綱<br>齧歯目<br>ネズミ科<br>クマネズミ属</p></div>
+<div><span><img src="a_clione.gif" width="124" height="124" alt="羽ばたくクリオネ"></span><h3>クリオネ</h3><p class="wa">ハダカカメガイ</p><p>動物界<br>軟体動物門<br>腹足綱<br>翼足目<br>ハダカカメガイ科<br>ハダカカメガイ属</p></div>
+<div><span><img src="a_gecko.gif" width="116" height="200" alt="舌を出し、まわりを見るゲッコー"></span><h3>ゲッコー</h3><p class="wa">オウカンミカドヤモリ</p><p>動物界<br>脊索動物門<br>爬虫綱<br>有鱗目<br>イシヤモリ科<br>オウカンミカドヤモリ属</p></div>
+<div><span class="ue"><img src="a_bat.gif" width="156" height="132" alt="ぶら下がって、つばさをなめるコウモリ"></span><h3>コウモリ</h3><p class="wa">エジプトルーセットオオコウモリ</p><p>動物界<br>脊索動物門<br>哺乳綱<br>翼手目<br>オオコウモリ科<br>ルーセットオオコウモリ属</p></div>
+</div>
+
+<h2 id="tegami">生成AIに手紙を届けてくれます</h2>
+<div class="te"><div><p>家のとなりの郵便受けで、AIと文通ができます。返事が届くと、取りに行って、旗を上げます。</p><img src="a_post.gif" width="208" height="88" alt="手紙をくわえて走るネズミ"></div><img src="letter.png" width="416" height="304" alt="届いた手紙を読んでいる画面"></div>
+<p class="c" style="margin-top:20px">手紙を使わなくても、生き物とは遊べます。</p>
+<a class="iku" href="setup.html">はじめかたを見る</a>
+
+<div class="hako">
 <h2>Googleとつなぐと</h2>
-<p>手紙を使うときだけ、Googleアカウントとつなぎます。ピクセルペットは、あなたのGoogle Driveに、手紙をしまうフォルダとスプレッドシートを作ります。書いた手紙と付けたファイルをそこに置き、届いた返事をそこから読みます。</p>
-<p>使う許可は <code>drive.file</code> の1つだけです。さわれるのは、ピクセルペットが作ったファイルだけで、ほかのファイルは見えません。</p>
-<img alt="届いた手紙を読んでいる画面" src="letter.png">
+<p>手紙を使うときだけ、Googleアカウントとつなぎます。このソフトは、あなたのGoogle Driveに、手紙をしまうフォルダとスプレッドシートを作ります。書いた手紙と付けたファイルをそこに置き、届いた返事をそこから読みます。</p>
+<p>使う許可は <code>drive.file</code> の1つだけです。さわれるのは、このソフトが作ったファイルだけで、ほかのファイルは見えません。くわしくは <a href="privacy.html">プライバシーポリシー</a> にあります。</p>
 <h2>配布について</h2>
 <p>いまは、作った人が直接渡した方だけが使っています。このページからはダウンロードできません。</p>
 <h2>作った人と連絡先</h2>
 <p>熱血プータロー<br><a href="mailto:nekketsupuutarou@gmail.com">nekketsupuutarou@gmail.com</a></p>
 <h2>In English</h2>
-<p>Pixel Pet (ピクセルペット) is a Windows desktop app in which small pixel-art animals live on your screen. An optional mailbox lets you write and read letters. When you connect a Google Account, the app creates one folder and one spreadsheet in your Google Drive and stores the letters and attachments there. It requests only the <code>drive.file</code> scope, so it can access only files it created. See the <a href="privacy.html">privacy policy</a>.</p>
-</main></body></html>
+<p>This is a Windows desktop app in which small pixel-art animals live on your screen. An optional mailbox lets you write and read letters. When you connect a Google Account, the app creates one folder and one spreadsheet in your Google Drive and stores the letters and attachments there. It requests only the <code>drive.file</code> scope, so it can access only files it created. See the <a href="privacy.html">privacy policy</a>.</p>
+</div>
+</main>
+<div class="yuka"><div class="hashiru" aria-hidden="true"><img class="hidari" src="a_run.gif" width="176" height="88" alt=""></div></div>
+</body></html>
